@@ -1,0 +1,15 @@
+@{
+    ViewBag.Title = "Resultado del Clima";
+}
+
+<h2>Clima en @ViewBag.Ciudad</h2>
+
+<ul>
+    <li>Latitud: @ViewBag.Latitud</li>
+    <li>Longitud: @ViewBag.Longitud</li>
+    <li>Temperatura: @ViewBag.Temperatura °C</li>
+    <li>Velocidad del Viento: @ViewBag.VelocidadViento km/h</li>
+    <li>Dirección del Viento: @ViewBag.DireccionViento °</li>
+</ul>
+
+<a href="@Url.Action("Index", "Home")">Volver</a>
