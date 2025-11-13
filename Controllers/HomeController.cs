@@ -68,6 +68,7 @@ public class HomeController : Controller
             return View();
         }
 
+
         string climaJson = climaResponse.Content.ReadAsStringAsync().Result;
 
         Newtonsoft.Json.Linq.JObject dc = Newtonsoft.Json.Linq.JObject.Parse(climaJson);

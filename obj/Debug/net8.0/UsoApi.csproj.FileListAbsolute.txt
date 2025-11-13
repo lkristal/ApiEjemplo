@@ -125,3 +125,4 @@ C:\Leo\ORT\Tps\EjemploConsumoApi\Api_Clima\obj\Debug\net8.0\refint\UsoApi.dll
 C:\Leo\ORT\Tps\EjemploConsumoApi\Api_Clima\obj\Debug\net8.0\UsoApi.pdb
 C:\Leo\ORT\Tps\EjemploConsumoApi\Api_Clima\obj\Debug\net8.0\UsoApi.genruntimeconfig.cache
 C:\Leo\ORT\Tps\EjemploConsumoApi\Api_Clima\obj\Debug\net8.0\ref\UsoApi.dll
+C:\Leo\ORT\Tps\EjemploConsumoApi\Api_Clima\obj\Debug\net8.0\UsoApi.sourcelink.json
